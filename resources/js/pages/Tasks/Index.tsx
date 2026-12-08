@@ -94,6 +94,7 @@ export default function TasksIndex({ tasks }: Props) {
                                 checked={task.completed}
                                 onCheckedChange={() => toggle(task)}
                                 aria-label="Отметить выполненной"
+                                className="border-white data-[state=checked]:bg-white data-[state=checked]:text-black"
                             />
                             <span
                                 className={
